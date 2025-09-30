@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title> <h1> college Admission form</h1>
+    </title>
+</head>
+<body>
+
+    <h2> college Admission form</h2>
+       <!--persnol information --><fieldset> 
+        <legend>--persnol information</legend>
+   Name:  <br>   
+      <input type="text" placeholder="Enter your name">
+    <br><br>
+   Father Name:  <br>
+   <input type="text" placeholder="Enter your Father name">
+  <br><br>
+  Date of birth:
+  <br> <input type="date" id="dob" name="dob" required>
+ <br><br> CNIC:
+ <br>  
+  <input type="text"placeholder="45402-234574-0">
+  <br> <br>
+    </legend> 
+  Gender:
+         <input type="radio"id="male"name="Gender"value="male"> Male
+   <input type="radio"id="female" name="Gender" value="female"> Female
+  <br> <br> 
+   Contact Number: <br> 
+   <input type placeholder="(000)000-0000">
+   <br> <br>
+   Father Number <br>
+     <input type=" text"  
+ placeholder="(000)000-0000"> <br><br>
+   E-mail  
+  <br> <input type ="text" placeholder=ex:myname@example.com><br>
+  <br> City:
+    <input type="text"><br> 
+       <br>
+   Current Address: <br> <br>
+<textarea name=" id="" cols="30" rows="4"></textarea > 
+   <br></fieldset>
+    <br>
+        <!-- Acadamic informatiom--><fieldset> 
+          <legend> Acadamic informatiom</legend>
+      <br>
+    Domicile district :<br> <br> <input type=" text"> <br><br>
+Last school Name: <br> <br>
+ <input type="text "placeholder=" Enter school name">
+<br> <br> 
+Board of Examination:<br> <br>
+ <input type="text" placeholder="eg BISE Nawabshah"> 
+<br> <br>
+ Matricculation year :<br><BR> 
+  <input type="text" placeholder="yyyy">
+<br> <br>
+ Matricculation Total Mark:<br> <BR>
+   <input type="text"placeholder="Enter your total Mark"> 
+<br><br>
+Matricculation marks :<br> <br>
+ <input type="text"  placeholder="Enter your obtain marks"> <br> <br>
+persentage: <BR><br> 
+  <input type="text" placeholder="auto/manual%"><br> <br>
+Current studying: <br> <BR>
+   <input type="text"placeholder="Enter your current study"> <br> <br>
+College: <br> <BR>
+   <input type="text"placeholder=" enter your college"><br> <br>
+  program applying For:
+   <name="program" id="program"> <select id="program" name="program" required>
+    <option value="">--select program--</option>
+  <option value="web design"> web desing </option> 
+  <option value="ghraphic design"> ghraphic desing</option> 
+  <option value=" freelancing"> freelancing</option>
+        <option value=" E-commerce">E-commerce</option>
+        <option value="ICS">ICS (Computer Science)</option>
+     
+      </select><br><br>
+     </fieldset>
+
+    <!-- Document Upload --> <fieldset> 
+      
+      <legend>Upload Document</legend><br>
+
+      <label for="marksheet">Matric Marksheet (PDF or Image):</label><br>
+      <input type="file" id="marksheet" name="marksheet" accept=".pdf,.jpg,.jpeg,.png" required><br><br>
+
+      <label for="cnicUpload">CNIC / B-Form (PDF or Image):</label><br>
+      <input type="file" id="cnicUpload" name="cnicUpload" accept=".pdf,.jpg,.jpeg,.png" required><br><br>
+
+      <label for="photo">Recent Passport Size Photo:</label><br>
+      <input type="file" id="photo" name="photo" accept=".jpg,.jpeg,.png" required><br><br>
+      <label for=" Domicile"> your Domicile(pdf or Image):</label><br>
+      <input type="file" id="Domicile" name="Domicile" accept="jpg,. jpeg,. png" required><br><br>
+    </fieldset>
+    <br>
+
+    <!-- Declaration -->
+    <fieldset>
+      <legend>Declaration</legend>
+      <input type="checkbox" id="declare" name="declare" required>
+      <label for="declare">I hereby declare that all the information provided is true and correct to the best of my knowledge.</label>
+    </fieldset>
+    <br>
+
+    <!-- Submit Buttons -->
+    <input type="submit" value="Submit Application">
+    <input type="reset" value="Clear Form">
+
+  </form>
+  
+    <br>
+
+
+</body>
+</html> 
